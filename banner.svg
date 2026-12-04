@@ -1,0 +1,22 @@
+<svg width="1200" height="200" viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Navy blue hero background" preserveAspectRatio="xMidYMid slice">
+  <title>Navy blue hero background</title>
+  <defs>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="40%" stop-color="#16233a"/>
+      <stop offset="100%" stop-color="#121a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="200" fill="url(#navy)" rx="16"/>
+  <circle cx="200" cy="100" r="140" fill="#1e3a8a" filter="url(#blur)"/>
+  <circle cx="1000" cy="80" r="160" fill="#0ea5e9" fill-opacity="0.35" filter="url(#blur)"/>
+  <circle cx="600" cy="130" r="120" fill="#312e81" fill-opacity="0.4" filter="url(#blur)"/>
+  <circle cx="600" cy="100" r="300" fill="url(#glow)"/>
+</svg>

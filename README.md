@@ -1,25 +1,7 @@
 <h1 align="center">Hi there, I'm <a href="https://github.com/idanleroux" target="_blank">Idan le Roux</a> 👋</h1>
 
 <p align="center">
-  <svg width="100%" height="220" viewBox="0 0 1400 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Navy blue hero background" preserveAspectRatio="xMidYMid slice">
-    <title>Navy blue hero background</title>
-    <defs>
-      <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#0b1120"/>
-        <stop offset="40%" stop-color="#16233a"/>
-        <stop offset="100%" stop-color="#121a2e"/>
-      </linearGradient>
-      <radialGradient id="glow" cx="50%" cy="50%" r="70%">
-        <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.4"/>
-        <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
-      </radialGradient>
-    </defs>
-    <rect width="1400" height="220" fill="url(#navy)" rx="16"/>
-    <circle cx="220" cy="110" r="150" fill="#1e3a8a" opacity="0.5"/>
-    <circle cx="1180" cy="90" r="170" fill="#0ea5e9" opacity="0.35"/>
-    <circle cx="700" cy="150" r="130" fill="#312e81" opacity="0.4"/>
-    <circle cx="700" cy="110" r="340" fill="url(#glow)"/>
-  </svg>
+  <img src="banner.svg" alt="Navy blue hero background" width="100%"/>
 </p>
 
 <p align="center">
