@@ -32,7 +32,7 @@ I'm Idan, a DSD T-level student at Exeter College passionate about building thin
 
 ### 📊 GitHub Stats
 
-![Idan's GitHub stats](https://github-readme-stats.vercel.app/api?username=idanleroux&show_icons=true&theme=tokyonight&hide_border=true)
+[![Idan's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idanleroux&theme=tokyonight)](https://github.com/idanleroux?tab=repositories)
 
 ---
 
