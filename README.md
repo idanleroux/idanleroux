@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm <a href="https://github.com/idanleroux" target="_blank">Idan le Roux</a> 👋</h1>
+<h1 align="center">Hi there, I'm <a href="https://idanleroux.com" target="_blank">Idan le Roux</a> 👋</h1>
 
 <p align="center">
   <img src="banner.svg" alt="Navy blue hero background" width="100%"/>
