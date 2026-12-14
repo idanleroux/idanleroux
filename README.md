@@ -19,7 +19,16 @@ I'm Idan, a DSD T-level student at Exeter College passionate about building thin
 - 🏫 Im doing a work placement project at Exeter University using C# and unity, I'm co-team-leader!
 - 💬 Ask me about Python, web development, or my college course
 - 👔 I enjoy leadership in team groups and taking charge on projects, I was a project lead on an AWS workplacement!
+- 🤖 Experince with AI develpment, through boith my course and my own develpment.
 - 📫 How to reach me: via GitHub issues or email
+
+### Expereince
+
+- Home projects using opencode and git
+- Wokrked with amazon webservices
+- Worked with Exeter university
+- T-level from Exeter College
+
 
 ### 🛠️ Technologies & Tools
 
